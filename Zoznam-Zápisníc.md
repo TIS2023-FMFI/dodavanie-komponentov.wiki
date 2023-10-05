@@ -1,1 +1,0 @@
-[Zápisnica 5.10.](https://github.com/TIS2023-FMFI/dodavanie-komponentov/wiki/Z%C3%A1pisnica-5.10.)
