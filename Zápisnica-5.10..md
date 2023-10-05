@@ -1,1 +1,0 @@
-Tu bude zápisnica z 5.10.
