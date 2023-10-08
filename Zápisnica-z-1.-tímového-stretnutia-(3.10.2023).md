@@ -15,7 +15,7 @@
 
 ### 1. Zhodnotenie predošlého týždňa
 
-V piatok 29.9.2023 sa v Trnave v prevádzke BOGE uskutočnilo úvodné stretnutie so zadávateľom, na ktorom sa prebrali hlavné funkcionality projektu. Poznámky zo stretnutia boli prepísané a upravené. Na stretnutí boli prítomní všetci členovia tímu. 
+V piatok 29.9.2023 sa v Trnave v prevádzke BOGE uskutočnilo úvodné stretnutie so zadávateľom, na ktorom sa prebrali hlavné funkcionality projektu. Na stretnutí boli prítomní všetci členovia tímu. Poznámky zo stretnutia boli prepísané a upravené. 
 
 ### 2. Rozdelenie rolí v tíme
 
