@@ -8,13 +8,14 @@
 2. Katalóg požiadaviek
 3. Návrh
 4. Dohodnutie stretnutia ohľadom Katalógu požiadaviek a Návrhu
-5. Plán na nasledujúci týždeň
+5. Dohodnutie stretnutia s IT tímom BOGE
+6. Plán na nasledujúci týždeň
 
 ---
 
 ### 1) Zhodnotenie predošlého týždňa
 
-Tím začal pracovať na Katalógu požiadaviek. Vladyslav požiadal o kontakt na systémového administrátora alebo správcu systému, na ktorý stále čakáme.
+Tím začal pracovať na Katalógu požiadaviek. Vladyslav požiadal o kontakt na systémového administrátora alebo správcu systému. 
 
 ### 2) Katalóg požiadaviek
 
@@ -26,11 +27,15 @@ Tím začal riešiť Návrh. Úlohy ohľadom návrhu sa rozdelia na zajtrajšom 
 
 ### 4) Dohodnutie stretnutia ohľadom Katalógu požiadaviek a Návrhu
 
-Tím sa stretne online v piatok o 17:00.
+Tím sa stretne online v piatok 20.10. o 17:00.
 
-### 5) Plán na nasledujúci týždeň
+### 5) Dohodnutie stretnutia s IT tímom BOGE
 
-Tím bude naďalej pracovať na Katalógu požiadaviek, čo najskôr sa kontaktuje so systémovým administrátorom alebo správcom systému a začne pracovať na návrhu.
+Tím telefonicky dohodol online stretnutie s IT tímom firmy BOGE. Konať sa bude online na MS Teams v utorok 24.10. o 15:00.
+
+### 6) Plán na nasledujúci týždeň
+
+Tím bude naďalej pracovať na Katalógu požiadaviek, bude diskutovať o projekte s IT tímom firmy BOGE a začne pracovať na návrhu.
 
 ---
 
