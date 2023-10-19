@@ -44,4 +44,6 @@ Piatok 13.10. o 10:00 online
 
 Kontaktovanie systémového administrátora so spísanými otázkami. Písanie katalógu požiadaviek.
 
+---
+
 **Zapísal:** Juraj Gavura
