@@ -1,3 +1,5 @@
 [Zápisnica 3.10.](https://github.com/TIS2023-FMFI/dodavanie-komponentov/wiki/Z%C3%A1pisnica-z-1.-t%C3%ADmov%C3%A9ho-stretnutia-(3.10.2023))
 
 [Zápisnica 12.10.](https://github.com/TIS2023-FMFI/dodavanie-komponentov/wiki/Z%C3%A1pisnica-z-2.-t%C3%ADmov%C3%A9ho-stretnutia-(12.10.-2023))
+
+[Zápisnica 19.10.](https://github.com/TIS2023-FMFI/dodavanie-komponentov/wiki/Z%C3%A1pisnica-z-3.-t%C3%ADmov%C3%A9ho-stretnutia-(19.10.-2023))
