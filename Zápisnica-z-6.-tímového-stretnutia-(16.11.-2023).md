@@ -26,11 +26,11 @@ Tím zhodnotil a dokončil návrh používateľského rozhrania. Návrh použív
 
 ### 5) Rozdelenie práce
 
-Tím si rozdelil prácu na nasledujúci týždeň. Michal - prieskum + UI, Vladyslav - diagram komponentov (D.), Juraj - dátový model (B.), Paulína - stavový diagram + UI
+Tím si rozdelil prácu na nasledujúci týždeň. Michal - prieskum + UI, Vladyslav - diagram komponentov (D.), Juraj - dátový model (B.), Paulína - stavový diagram + UI (D.)
 
 ### 6) Plán na nasledujúci týždeň
 
-Po získaní odpovede od zadávateľa tím podpíše a pošle dohody o mlčanlivosti a v prípade potreby upraví Katalóg požiadaviek. Ďalej bude tím pokračovať v práci na Návrhu a začne písať Testovacie scenáre. Tím odošle zadávateľovi návrh používateľského rozhrania na kontrolu. 
+Po získaní odpovede od zadávateľa tím podpíše a pošle dohody o mlčanlivosti a v prípade potreby upraví Katalóg požiadaviek. Ďalej bude tím pokračovať v práci na Návrhu. Tím odošle zadávateľovi návrh používateľského rozhrania na kontrolu. 
 
 ---
 
