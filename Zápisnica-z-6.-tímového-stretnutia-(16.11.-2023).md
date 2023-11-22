@@ -22,7 +22,7 @@ Tím prediskutoval detaily implementácie systému, ktoré sú potrebné na doko
 
 ### 3) Používateľské rozhranie
 
-Tím zhodnotil a dokončil návrh používateľského rozhrania. Návrh používateľského rozhrania je pripravený na odoslanie zadávateľovi.
+Tím zhodnotil návrh používateľského rozhrania. 
 
 ### 5) Rozdelenie práce
 
@@ -30,7 +30,7 @@ Tím si rozdelil prácu na nasledujúci týždeň. Michal - prieskum + UI, Vlady
 
 ### 6) Plán na nasledujúci týždeň
 
-Po získaní odpovede od zadávateľa tím podpíše a pošle dohody o mlčanlivosti a v prípade potreby upraví Katalóg požiadaviek. Ďalej bude tím pokračovať v práci na Návrhu. Tím odošle zadávateľovi návrh používateľského rozhrania na kontrolu. 
+Po získaní odpovede od zadávateľa tím podpíše a pošle dohody o mlčanlivosti a v prípade potreby upraví Katalóg požiadaviek. Ďalej bude tím pokračovať v práci na Návrhu. 
 
 ---
 
