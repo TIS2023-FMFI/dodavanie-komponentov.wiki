@@ -23,7 +23,7 @@ Na stretnutí členovia tímu prebrali dostupné riešenia otázky ako je možn�
 
 Michal - research funkcionalít
 Paulína - špecifikácia vonkajších interfacov, plán implementácie, písanie celkového návrhu
-Vladislav - testovacie scenáre
+Vladyslav - testovacie scenáre
 Juraj - používateľské rozhranie
 
 ### 4) Plán na nasledujúci týždeň
