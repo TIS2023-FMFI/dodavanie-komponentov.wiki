@@ -13,22 +13,22 @@
 
 ### 1) Zhodnotenie predošlého týždňa
 
-Tím pracoval na návrhoch, sú hotové prvé verzie stavového diagramu, diagramu komponentov a dátového modelu. Taktiež sa pokračovalo v tvorbe návrhu grafického rozhrania. Od zadávateľa tím dostal prihlasovacie údaje k účtom pre prácu v prostredí Microsoft.
+Tím pokračoval v tvorbe návrhov, riešenia potrebných funkcionalít stránky a mal stretnutie so zadávateľom. Konkrétne už vieme vytvoriť novú objednávku a pridať ju do databázy objednávok.
 
 ### 2) Online stretnutie so zadávateľom
 
-Na stretnutí členovia tímu prebrali riešenie, 
+Na stretnutí členovia tímu prebrali dostupné riešenia otázky ako je možné pracovať vo firemnom prostredí, teda spojazdnenie firemných účtov. K záveru sa nedostali, ďalšie riešenia budú k dispozícii v pondelok. Ďalej sa prebralo so zadávateľom základné používateľské rozhranie a dátový model.
 
 ### 3) Rozdelenie ďalšej práce
 
 Michal - research funkcionalít
-Paulína - špecifikácia vonkajších interfejsov, plán implementácie, písanie celkového návrhu
-Vladislav - 
-Juraj - 
+Paulína - špecifikácia vonkajších interfacov, plán implementácie, písanie celkového návrhu
+Vladislav - testovacie scenáre
+Juraj - používateľské rozhranie
 
 ### 4) Plán na nasledujúci týždeň
 
-Tím prinesie podpísané dohody o mlčanlivosti do firmy zadávateľa. Nastane online stretnutie so zadávateľom ohľadom posledných úprav katalógu požiadaviek. Po stretnutí so zadávateľom budú mať členovia tímu súkromné online stretnutie, kde dokončia zatiaľ vytvorené návrhy a dohodnú sa na postupe pre vytvorenie zvyšných návrhov.
+V pondelok by sa mal vyriešiť problém s účtami. Tím bude pracovať na dokončovaní návrhu a začne písať nejaké testovacie scenáre.
 
 ---
 
