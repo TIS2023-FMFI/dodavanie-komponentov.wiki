@@ -21,10 +21,10 @@ Na stretnutí členovia tímu prebrali dostupné riešenia otázky ako je možn�
 
 ### 3) Rozdelenie ďalšej práce
 
-- Michal - research funkcionalít
-- Paulína - špecifikácia vonkajších interfacov, plán implementácie, písanie celkového návrhu
-- Vladyslav - testovacie scenáre
-- Juraj - používateľské rozhranie
+Michal - research funkcionalít <br />
+Paulína - špecifikácia vonkajších interfacov, plán implementácie, písanie celkového návrhu <br />
+Vladyslav - testovacie scenáre <br />
+Juraj - používateľské rozhranie
 
 ### 4) Plán na nasledujúci týždeň
 
